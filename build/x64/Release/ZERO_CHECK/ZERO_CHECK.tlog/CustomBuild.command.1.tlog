@@ -1,0 +1,10 @@
+^D:\USERS\NOTES\形式语言与自动机\FLA25PROJ3\BUILD\CMAKEFILES\A446654C134C84C220BFA77DB2A57676\GENERATE.STAMP.RULE
+setlocal
+D:\mingw64\bin\cmake.exe -SD:/Users/notes/形式语言与自动机/FLA25proj3 -BD:/Users/notes/形式语言与自动机/FLA25proj3/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Users/notes/形式语言与自动机/FLA25proj3/build/tmp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

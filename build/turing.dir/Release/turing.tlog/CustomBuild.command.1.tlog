@@ -1,0 +1,10 @@
+^D:\USERS\NOTES\形式语言与自动机\FLA25PROJ3\CMAKELISTS.TXT
+setlocal
+D:\mingw64\bin\cmake.exe -SD:/Users/notes/形式语言与自动机/FLA25proj3 -BD:/Users/notes/形式语言与自动机/FLA25proj3/build --check-stamp-file D:/Users/notes/形式语言与自动机/FLA25proj3/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,3 @@
+D:/Users/notes/形式语言与自动机/FLA25proj3/build/CMakeFiles/turing.dir
+D:/Users/notes/形式语言与自动机/FLA25proj3/build/CMakeFiles/ALL_BUILD.dir
+D:/Users/notes/形式语言与自动机/FLA25proj3/build/CMakeFiles/ZERO_CHECK.dir
